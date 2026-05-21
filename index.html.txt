@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fou2Running 🇫🇷</title>
+
+<style>
+
+body {
+
+    margin: 0;
+
+    font-family: Arial;
+
+    background: #f5f5f5;
+
+    text-align: center;
+
+}
+
+h1 {margin-top:20px;}
+
+.btn {
+
+    background:#00c97b;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    margin:15px;
+
+    font-weight:bold;
+
+}
+
+.box {
+
+    background:white;
+
+    margin:20px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+.faq {
+
+    background:#00c97b;
+
+    color:white;
+
+    padding:15px;
+
+    margin:20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+.faq-content {
+
+    background:white;
+
+    margin:-15px 20px 20px 20px;
+
+    padding:15px;
+
+    border-radius:0 0 10px 10px;
+
+    display:none;
+
+}
+
+hr {
+
+    border:none;
+
+    border-top:1px solid #ddd;
+
+    margin:15px 0;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Fou2Running 🇫🇷</h1>
+
+<p><b>LE FOURNISSEUR ACHAT-REVENTE</b></p>
+
+<p>LE PLUS RENTABLE POUR ATTEINDRE 10K/MOIS</p>
+
+<a class="btn" href="https://www.paypal.me/FournisseurFiable75">
+
+ACCÈS COMPLET 5€
+
+</a>
+
+<p style="color:gray;">(si tu ne peux pas PayPal viens pv)</p>
+
+<div class="box">
+
+<h2>PACK FOURNI</h2>
+
+<p>Accès complet au fournisseur + stratégie</p>
+
+<h2>5€</h2>
+
+<p>Paiement unique • Accès à vie</p>
+
+<ul style="text-align:left;">
+
+<li>Accès fournisseur</li>
+
+<li>Stratégie</li>
+
+<li>PDF complet</li>
+
+<li>Plan de lancement</li>
+
+</ul>
+
+</div>
+
+<a class="btn" href="https://t.me/+ffTwdqhLlbMzNWQ0">
+
+REJOINDRE TELEGRAM
+
+</a>
+
+<!-- BOOST VENTES -->
+
+<div class="box">
+
+<p>🔥 <b id="viewers">12</b> personnes regardent cette page</p>
+
+<p>💸 <b id="sales">27</b> ventes aujourd’hui</p>
+
+<p>⚠️ Plus que <b id="stock">8</b> places disponibles</p>
+
+</div>
+
+<!-- AVIS -->
+
+<div class="box">
+
+<h2>⭐ Avis clients</h2>
+
+<div style="text-align:left;">
+
+<p><b>Lucas ⭐⭐⭐⭐⭐</b><br>Franchement rentable 🔥</p><hr>
+
+<p><b>Enzo ⭐⭐⭐⭐⭐</b><br>Fournisseur validé</p><hr>
+
+<p><b>Mathis ⭐⭐⭐⭐⭐</b><br>5€ largement rentabilisé</p><hr>
+
+<p><b>Yanis ⭐⭐⭐⭐⭐</b><br>Ça marche vraiment 💸</p><hr>
+
+<p><b>Adam ⭐⭐⭐⭐⭐</b><br>Parfait pour débuter</p>
+
+</div>
+
+</div>
+
+<!-- FAQ -->
+
+<div class="faq" onclick="toggleFAQ(1)">
+
+Comment se passe la livraison du fournisseur ?
+
+</div>
+
+<div id="faq1" class="faq-content">
+
+Tu reçois ton accès par e-mail immédiatement après ton paiement, 24h/24, 7j/7.
+
+</div>
+
+<div class="faq" onclick="toggleFAQ(2)">
+
+Le fournisseur livre-t-il en France et en Belgique ?
+
+</div>
+
+<div id="faq2" class="faq-content">
+
+Oui, livraison en Europe. 2 semaines en moyenne avec suivi.
+
+</div>
+
+<script>
+
+function toggleFAQ(id) {
+
+var x = document.getElementById("faq"+id);
+
+x.style.display = (x.style.display === "block") ? "none" : "block";
+
+}
+
+function randomUpdate() {
+
+document.getElementById("viewers").innerText = Math.floor(Math.random()*10)+8;
+
+document.getElementById("sales").innerText = Math.floor(Math.random()*20)+20;
+
+document.getElementById("stock").innerText = Math.floor(Math.random()*5)+3;
+
+}
+
+setInterval(randomUpdate, 5000);
+
+</script>
+
+</body>
+
+</html>
